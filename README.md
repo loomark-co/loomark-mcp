@@ -1,6 +1,7 @@
 # Loomark MCP server
 
 [![npm](https://img.shields.io/npm/v/@loomark/mcp)](https://www.npmjs.com/package/@loomark/mcp)
+[![Loomark MCP connector](https://glama.ai/mcp/connectors/co.loomark/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.loomark/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-co.loomark%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=co.loomark/mcp)
 
 Official MCP server for [Loomark](https://loomark.co/en/mcp) — marketing analytics for
