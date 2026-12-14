@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "loomark": {
+      "type": "http",
+      "url": "https://app.loomark.co/api/mcp"
+    }
+  }
+}
