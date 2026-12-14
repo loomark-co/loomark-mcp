@@ -1,6 +1,6 @@
 {
   "name": "@loomark/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "co.loomark/mcp",
   "description": "Loomark MCP server: ask Claude, ChatGPT or Cursor about Google Ads, Meta, TikTok, Microsoft, LinkedIn ads, GA4, Search Console, Shopify and WooCommerce — spend, ROAS, CPA, conversions, profit, tracking.",
   "license": "MIT",
