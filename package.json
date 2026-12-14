@@ -1,0 +1,44 @@
+{
+  "name": "@loomark/mcp",
+  "version": "1.0.0",
+  "mcpName": "co.loomark/mcp",
+  "description": "Connect local MCP clients (Claude Desktop, Cursor, …) to your Loomark workspace over stdio.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "loomark-mcp": "bin/loomark-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "loomark",
+    "marketing",
+    "analytics",
+    "mcp-server",
+    "claude",
+    "cursor",
+    "google-ads",
+    "meta-ads",
+    "ga4",
+    "shopify",
+    "woocommerce"
+  ],
+  "homepage": "https://loomark.co/en/mcp",
+  "bugs": {
+    "email": "info@loomark.co"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loomark-co/loomark-mcp.git"
+  }
+}

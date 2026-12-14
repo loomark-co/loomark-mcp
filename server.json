@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.loomark/mcp",
+  "title": "Loomark",
+  "description": "Ask AI about your ad spend, conversions, store profit and tracking across all marketing channels.",
+  "websiteUrl": "https://loomark.co/en/mcp",
+  "version": "1.0.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.loomark.co/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@loomark/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "LOOMARK_TOKEN",
+          "description": "Personal token (lmk_…) from Loomark: Settings → AI agents",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "LOOMARK_URL",
+          "description": "Your Loomark address; set only for self-hosted Enterprise",
+          "isRequired": false,
+          "default": "https://app.loomark.co"
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/loomark-co/loomark-mcp",
+    "source": "github"
+  }
+}
