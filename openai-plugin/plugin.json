@@ -1,0 +1,116 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "loomark",
+  "version": "1.0.0",
+  "description": "Ask about ad spend, ROAS, conversions, store profit and tracking across Google Ads, Meta, TikTok, GA4, Shopify and WooCommerce.",
+  "author": {
+    "name": "Loomark Ltd",
+    "url": "https://loomark.co"
+  },
+  "homepage": "https://loomark.co/en/mcp",
+  "repository": "https://github.com/loomark-co/loomark-mcp",
+  "license": "MIT",
+  "keywords": [
+    "marketing analytics",
+    "google ads",
+    "meta ads",
+    "tiktok ads",
+    "ga4",
+    "shopify",
+    "woocommerce",
+    "roas",
+    "ppc",
+    "conversions api"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Loomark",
+        "shortDescription": "Marketing analytics & ad data",
+        "longDescription": "Loomark brings your marketing data into ChatGPT. Ask in plain language about ad spend, clicks, CPC, CPA, conversions and ROAS across Google Ads, Meta (Facebook and Instagram), TikTok, Microsoft Advertising, LinkedIn, Pinterest, Snapchat, Reddit and X; website traffic and sources from GA4 and Google Search Console; and Shopify or WooCommerce orders, refunds and profit per campaign after product costs.\n\nWhat you can do:\n- Get a weekly ads report and compare any two periods.\n- Find out why CPA grew, down to the campaign, ad group and ad.\n- Run a rule-based audit of your ad accounts (19 checks) and get a prioritised fix list with the spend at risk.\n- See profit and ROAS by channel and campaign, cohorts and order summaries.\n- Check tracking health: server-side conversions, duplicates between pixel and Conversions API, click IDs.\n\nWho it is for: in-house marketing teams, e-commerce managers and agencies that already use Loomark.\n\nHow it works: sign in with your Loomark account (OAuth). ChatGPT sees exactly what you see in one workspace — your roles, brands and enabled modules. Ad accounts are read-only: the app cannot change budgets, bids or campaigns. Emails and phone numbers can be masked by your administrator, and every call is logged.\n\nLimitations: requires a Loomark workspace with connected ad accounts or a store; data is as fresh as the last sync (usually within an hour); some tools need paid Loomark modules.",
+        "developerName": "Loomark Ltd",
+        "category": "Business",
+        "capabilities": [
+          "Ad spend, clicks, CPC, CPA, conversions and ROAS by platform, campaign and ad",
+          "Compare periods and explain changes in CPA and ROAS",
+          "Rule-based ad account audit with a prioritised fix list",
+          "Store orders, refunds, cohorts and profit per campaign (Shopify, WooCommerce)",
+          "Website traffic and sources from GA4 and Google Search Console",
+          "Tracking health: server-side conversions, duplicates, click IDs",
+          "Read-only access to ad accounts"
+        ],
+        "websiteURL": "https://loomark.co/en/mcp",
+        "supportURL": "https://loomark.co/en/contact",
+        "privacyPolicyURL": "https://loomark.co/en/legal/privacy",
+        "termsOfServiceURL": "https://loomark.co/en/legal/terms",
+        "defaultPrompt": [
+          "Show ad spend, conversions and ROAS by platform for the last 7 days",
+          "Why did my CPA grow last week compared to the week before?",
+          "Audit my ad accounts and list the top 5 fixes"
+        ],
+        "brandColor": "#3D4EE8",
+        "brandColorDark": "#7B8BFF",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "composerIcon": "./assets/logo.png",
+        "composerIconDark": "./assets/logo-dark.png"
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "First release: read-only marketing analytics across ad platforms, GA4, Search Console, Shopify and WooCommerce, plus a rule-based ad account audit."
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Weekly ads overview across platforms",
+              "prompt": "Show my ad spend, conversions and ROAS by platform for the last 7 days.",
+              "tools_triggered": "get_ad_performance",
+              "expected_behavior": "Returns a per-platform table (Google Ads, Meta, etc.) with spend, conversions and ROAS for the last 7 days from the demo workspace, in the workspace currency."
+            },
+            {
+              "description": "Explain a CPA change between two periods",
+              "prompt": "Why did CPA grow last week compared to the week before?",
+              "tools_triggered": "compare_periods, get_ad_breakdown",
+              "expected_behavior": "Compares the two weeks, states the CPA change and names the campaigns or ad groups that drove it, with spend and conversion numbers."
+            },
+            {
+              "description": "Ad account audit",
+              "prompt": "Audit my ad accounts and give me the top 5 fixes.",
+              "tools_triggered": "audit_ads",
+              "expected_behavior": "Runs the rule-based audit and lists up to five findings ranked by severity and spend at risk, each with the rule that fired and a recommendation."
+            },
+            {
+              "description": "Store profit per campaign",
+              "prompt": "Which campaigns made a profit last month after product costs?",
+              "tools_triggered": "get_profit",
+              "expected_behavior": "Returns campaigns with revenue, ad spend, product costs and profit for last month from the demo store, and identifies profitable and unprofitable ones."
+            },
+            {
+              "description": "Website traffic by source",
+              "prompt": "How much website traffic came from paid search versus organic search this month?",
+              "tools_triggered": "get_site_metrics",
+              "expected_behavior": "Returns sessions (and conversions where available) split by source/medium for the current month, comparing paid and organic search."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in Paris tomorrow?"
+            },
+            {
+              "description": "Request to change ad accounts (not supported, read-only)",
+              "prompt": "Increase the daily budget of all my Meta campaigns by 20%."
+            },
+            {
+              "description": "General writing task",
+              "prompt": "Write a short poem about autumn."
+            }
+          ]
+        },
+        "demo_recording_url": "TODO",
+        "commerce": false
+      }
+    }
+  }
+}
