@@ -6,8 +6,23 @@
 
 Official MCP server for [Loomark](https://loomark.co/en/mcp) — marketing analytics for
 advertisers and e-commerce teams. Ask Claude, ChatGPT, Cursor or any MCP client about your
-ad spend, conversions, store profit and tracking across Google Ads, Meta, GA4, Shopify,
-WooCommerce and other channels.
+ad spend, ROAS, CPA, conversions, store profit and tracking across Google Ads, Meta,
+TikTok, Microsoft, LinkedIn, GA4, Search Console, Shopify, WooCommerce and other channels.
+
+**Data it can read**
+
+| Area | Sources |
+|---|---|
+| Advertising | Google Ads, Meta Ads (Facebook, Instagram), TikTok Ads, Microsoft Advertising (Bing), LinkedIn Ads, Pinterest Ads, Snapchat Ads, Reddit Ads, X Ads, ChatGPT Ads |
+| Website and search | Google Analytics 4 (GA4), Google Search Console, Google Business Profile, search demand, AI search visibility (brand mentions in AI answers), first-party tracking, attribution and customer journeys |
+| E-commerce | Shopify and WooCommerce — orders, refunds, product costs, cohorts, profit per campaign; tracking also on Magento, PrestaShop, OpenCart, Wix |
+| Leads and CRM | WordPress and form plugins, Tilda, Webflow, Typeform, CRM via API, offline conversions |
+| Conversions | Server-side tracking, Meta Conversions API, Google Ads enhanced and offline conversions, TikTok Events API, click IDs (gclid, fbclid, ttclid, msclkid) |
+
+Tools cover spend, clicks, CPC, CPA, ROAS and profit by channel, campaign and ad;
+website traffic and sources; store orders and cohorts; tracking health and duplicate
+conversions; and a 19-rule **ad account audit** with a prioritised fix list. Prompts
+include a weekly ads report, "why did CPA grow" and budget reallocation.
 
 **Example questions**
 
@@ -16,8 +31,9 @@ WooCommerce and other channels.
 - "Audit my Google Ads and Meta accounts and list the top 5 fixes."
 - "Are server-side conversions reaching Meta and Google without duplicates?"
 
-Access is read-only. The assistant sees exactly what you see in one workspace: your
-roles, brands and enabled modules.
+Ad accounts are read-only. The only changes an assistant can make are to Loomark tasks and
+briefs, off by default, previewed before they apply and written to the audit log. The
+assistant sees exactly what you see in one workspace: your roles, brands and enabled modules.
 
 ## Two ways to connect
 
