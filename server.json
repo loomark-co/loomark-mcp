@@ -4,7 +4,23 @@
   "title": "Loomark",
   "description": "Ask AI about ad spend, ROAS, conversions and store profit: Google Ads, Meta, TikTok, GA4, Shopify.",
   "websiteUrl": "https://loomark.co/en/mcp",
-  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://loomark.co/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://loomark.co/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "version": "1.0.3",
   "remotes": [
     {
       "type": "streamable-http",
