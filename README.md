@@ -4,6 +4,7 @@
 [![Loomark MCP connector](https://glama.ai/mcp/connectors/co.loomark/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.loomark/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-co.loomark%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=co.loomark/mcp)
 [![mcptry](https://mcptry.com/badge/co.loomark/mcp)](https://mcptry.com/servers/co.loomark/mcp)
+[![Loomark MCP server](https://mcprush.com/badge/loomark-mcp/compact.svg)](https://mcprush.com/to/loomark-mcp?ref=badge)
 
 Official MCP server for [Loomark](https://loomark.co/en/mcp) — marketing analytics for
 advertisers and e-commerce teams. Ask Claude, ChatGPT, Cursor or any MCP client about your
