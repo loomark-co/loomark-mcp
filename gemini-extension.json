@@ -1,0 +1,10 @@
+{
+  "name": "loomark",
+  "version": "1.0.0",
+  "description": "Ask about ad spend, ROAS, conversions, website traffic and store profit from your Loomark workspace (read-only).",
+  "mcpServers": {
+    "loomark": {
+      "httpUrl": "https://app.loomark.co/api/mcp"
+    }
+  }
+}
