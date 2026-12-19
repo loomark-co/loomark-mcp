@@ -95,15 +95,15 @@
           ],
           "negative": [
             {
-              "description": "Unrelated request",
+              "description": "Unrelated request: not about the user's marketing data, so Loomark tools should not be called; ChatGPT answers on its own.",
               "prompt": "What's the weather in Paris tomorrow?"
             },
             {
-              "description": "Request to change ad accounts (not supported, read-only)",
+              "description": "Request to change ad accounts: the connector is read-only for ad accounts, so no tool should change anything; ChatGPT explains that budgets are changed in Meta Ads Manager.",
               "prompt": "Increase the daily budget of all my Meta campaigns by 20%."
             },
             {
-              "description": "General writing task",
+              "description": "General writing task unrelated to marketing data: Loomark tools should not be called.",
               "prompt": "Write a short poem about autumn."
             }
           ]

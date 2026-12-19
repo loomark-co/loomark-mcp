@@ -1,0 +1,24 @@
+# Draft for docker/mcp-registry: servers/loomark-remote/server.yaml
+# Generate the final files with `task remote-wizard` in a fork; this draft is for reference.
+name: loomark-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity # pick the closest category the wizard offers (analytics/marketing if available)
+  tags:
+    - marketing
+    - analytics
+    - advertising
+    - remote
+about:
+  title: Loomark
+  description: Ask about ad spend, ROAS, conversions, website traffic and store profit from your Loomark workspace (read-only)
+  icon: https://loomark.co/apple-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.loomark.co/api/mcp
+oauth:
+  - provider: loomark-remote
+    secret: loomark-remote.personal_access_token
+    env: LOOMARK_REMOTE_PERSONAL_ACCESS_TOKEN
