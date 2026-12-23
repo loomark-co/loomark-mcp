@@ -1,6 +1,7 @@
 # Loomark MCP server
 
 [![npm](https://img.shields.io/npm/v/@loomark/mcp)](https://www.npmjs.com/package/@loomark/mcp)
+[![Loomark MCP server on Glama](https://glama.ai/mcp/servers/loomark-co/loomark-mcp/badges/score.svg)](https://glama.ai/mcp/servers/loomark-co/loomark-mcp)
 [![Loomark MCP connector](https://glama.ai/mcp/connectors/co.loomark/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/co.loomark/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-co.loomark%2Fmcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=co.loomark/mcp)
 [![mcptry](https://mcptry.com/badge/co.loomark/mcp)](https://mcptry.com/servers/co.loomark/mcp)
@@ -36,6 +37,12 @@ include a weekly ads report, "why did CPA grow" and budget reallocation.
 Ad accounts are read-only. The only changes an assistant can make are to Loomark tasks and
 briefs, off by default, previewed before they apply and written to the audit log. The
 assistant sees exactly what you see in one workspace: your roles, brands and enabled modules.
+
+## Try it on Glama
+
+The [Loomark MCP server listing on Glama](https://glama.ai/mcp/servers/loomark-co/loomark-mcp)
+lets you browse the server's tools, check its quality score and test it online with the
+[MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
 
 ## Two ways to connect
 
